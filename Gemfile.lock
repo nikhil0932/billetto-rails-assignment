@@ -76,8 +76,8 @@ GEM
       tzinfo (~> 2.0, >= 2.0.5)
     addressable (2.9.2)
       public_suffix (>= 2.0.2, < 8.0)
-    aggregate_root (3.2.0)
-      ruby_event_store (= 3.2.0)
+    aggregate_root (3.3.0)
+      ruby_event_store (= 3.3.0)
     arkency-command_bus (0.4.1)
       concurrent-ruby
     ast (2.4.3)
@@ -135,7 +135,7 @@ GEM
       logger
     faraday-net_http (3.5.0)
       net-http (~> 0.5)
-    globalid (1.4.0)
+    globalid (1.5.0)
       activesupport (>= 6.1)
     hashdiff (1.2.2)
     i18n (1.15.2)
@@ -261,15 +261,15 @@ GEM
     rails-html-sanitizer (1.7.2)
       loofah (~> 2.25, >= 2.25.3)
       nokogiri (>= 1.15.7, != 1.16.7, != 1.16.6, != 1.16.5, != 1.16.4, != 1.16.3, != 1.16.2, != 1.16.1, != 1.16.0.rc1, != 1.16.0)
-    rails_event_store (3.2.0)
+    rails_event_store (3.3.0)
       activejob (>= 6.0)
       activemodel (>= 6.0)
       activesupport (>= 6.0)
-      aggregate_root (= 3.2.0)
+      aggregate_root (= 3.3.0)
       arkency-command_bus (>= 0.4)
-      ruby_event_store (= 3.2.0)
-      ruby_event_store-active_record (= 3.2.0)
-      ruby_event_store-browser (= 3.2.0)
+      ruby_event_store (= 3.3.0)
+      ruby_event_store-active_record (= 3.3.0)
+      ruby_event_store-browser (= 3.3.0)
     railties (7.2.4)
       actionpack (= 7.2.4)
       activesupport (= 7.2.4)
@@ -343,14 +343,14 @@ GEM
       rubocop-performance (>= 1.24)
       rubocop-rails (>= 2.30)
     ruby-progressbar (1.13.0)
-    ruby_event_store (3.2.0)
+    ruby_event_store (3.3.0)
       concurrent-ruby (~> 1.0, >= 1.1.6)
-    ruby_event_store-active_record (3.2.0)
+    ruby_event_store-active_record (3.3.0)
       activerecord (>= 6.0)
-      ruby_event_store (= 3.2.0)
-    ruby_event_store-browser (3.2.0)
+      ruby_event_store (= 3.3.0)
+    ruby_event_store-browser (3.3.0)
       rack
-      ruby_event_store (= 3.2.0)
+      ruby_event_store (= 3.3.0)
     rubyzip (3.7.0)
     securerandom (0.4.1)
     selenium-webdriver (4.53.0)
@@ -429,7 +429,7 @@ DEPENDENCIES
   puma (>= 5.0)
   rails (~> 7.2.4)
   rails-controller-testing (~> 1.0)
-  rails_event_store (~> 3.2.0)
+  rails_event_store (~> 3.3.0)
   rspec-rails (~> 7.0)
   rubocop-rails-omakase
   selenium-webdriver
@@ -454,7 +454,7 @@ CHECKSUMS
   activestorage (7.2.4) sha256=cc82c0d1c50cfcd52197067a61ca16e5b3716c0ac2eba666b30449ba3532bddc
   activesupport (7.2.4) sha256=b97027b31e111675dba67b86edcd589acc25a0dddf8eecacca18d33a703a0788
   addressable (2.9.2) sha256=9117c7e7d6ee07230e75ce41fb9401ae55354dc654fcd0e862ba41d539e9a610
-  aggregate_root (3.2.0) sha256=7914349185c96fb5e8aa1c90627945e640ffc5e75649ff08f4b2c3dc6c9b1604
+  aggregate_root (3.3.0) sha256=5cc460969e7a5be0fb238d7e16bd8a3c82f18a37c436cc71279fdcadd5c76695
   arkency-command_bus (0.4.1) sha256=8acac50774080ecf6828ba2f953f1ae293e80878efd555267dbd61b2ee764bde
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
@@ -485,7 +485,7 @@ CHECKSUMS
   faker (3.8.0) sha256=c147b308df73a90f27a4fc84f18d4c22ef0ad9c2a64b2b61c86fd0ca71753efc
   faraday (2.15.1) sha256=8708154deda739c5e86cc42b74960e23e8491fce0eba9e11639a6a34b1ac288f
   faraday-net_http (3.5.0) sha256=2e7094c34e38754ee048cc3df47376f8657005d9375f8473bce1c3b526a22e36
-  globalid (1.4.0) sha256=037f12fbf1d9d7a014d501c2d5c77356fd4ddd96d7a7991d6700bba96706f427
+  globalid (1.5.0) sha256=2b38ddb12f0765feba4a38b71032d8917ee341aaec0931f5d362eb5b192de4a3
   hashdiff (1.2.2) sha256=e2e287452b42f18d2a8d82dd48c435e214a81dbadccf49344b956842a3b9127f
   i18n (1.15.2) sha256=00f9eb62412fe593b2a65a97daa75300d37abb8f7202ec748e94b6d46a9dd1b5
   importmap-rails (2.2.3) sha256=7101be2a4dc97cf1558fb8f573a718404c5f6bcfe94f304bf1f39e444feeb16a
@@ -545,7 +545,7 @@ CHECKSUMS
   rails-controller-testing (1.0.5) sha256=741448db59366073e86fc965ba403f881c636b79a2c39a48d0486f2607182e94
   rails-dom-testing (2.3.0) sha256=8acc7953a7b911ca44588bf08737bc16719f431a1cc3091a292bca7317925c1d
   rails-html-sanitizer (1.7.2) sha256=a21ef45b7a6639fc8e2282473c547514cb86ae271616162a946bf89148fa2424
-  rails_event_store (3.2.0) sha256=980db3bd1eb22937043480e98475ec4f6f8d0efa4bf3aa61ee5873c257ff6806
+  rails_event_store (3.3.0) sha256=c4881893d5f21b5e545f2f31efcb6662e0aada93487f7bdcc17503dce1032556
   railties (7.2.4) sha256=e4b754edc7b42c9f3d6cc3048832efe634d727aa59093a03bf8a78096917f121
   rainbow (3.1.1) sha256=039491aa3a89f42efa1d6dec2fc4e62ede96eb6acd95e52f1ad581182b79bc6a
   rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
@@ -565,9 +565,9 @@ CHECKSUMS
   rubocop-rails (2.38.0) sha256=6e2b7c532efa95e3050371bec20b8f5b025662acead8bc70ee31f0e3e6fa2f06
   rubocop-rails-omakase (1.1.0) sha256=2af73ac8ee5852de2919abbd2618af9c15c19b512c4cfc1f9a5d3b6ef009109d
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
-  ruby_event_store (3.2.0) sha256=69153903df68df1fe2b903f352241c17279f8679b0bc3686a23e3af3c5af7664
-  ruby_event_store-active_record (3.2.0) sha256=7ec7a7e676dbaed1d3d9b10ac41eaad51f7e1bc9291997214cd813633baec4e4
-  ruby_event_store-browser (3.2.0) sha256=678bb45c8db414b9b3d43b6e75594725797f2af547332959ce1d87bdd9cde21a
+  ruby_event_store (3.3.0) sha256=a3ca5d34c1029f18742147218e5e1a9a8230fe56cdc8309d230a9c65ce9a67bf
+  ruby_event_store-active_record (3.3.0) sha256=74375cee13765c900da8b32a4dbac700de74363049c70a13e383dc349230880a
+  ruby_event_store-browser (3.3.0) sha256=fe74bca82e3d9d508589309f4a67ae1464adec768709a539680e8aa22b9c60e6
   rubyzip (3.7.0) sha256=65c19294da75297a939006f3516deacc33185fbd721ff1954f7a231db6d3e121
   securerandom (0.4.1) sha256=cc5193d414a4341b6e225f0cb4446aceca8e50d5e1888743fac16987638ea0b1
   selenium-webdriver (4.53.0) sha256=211aa56ca366de20abf2af22f8f7742c5389ab834ab0d97de5e2bcb5f44f418d

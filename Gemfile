@@ -82,4 +82,4 @@ end
 gem "clerk-sdk-ruby", "~> 3.3.0"
 
 # Rails Event Store
-gem "rails_event_store", "~> 3.2.0"
+gem "rails_event_store", "~> 3.3.0"
